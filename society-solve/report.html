@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Report an Issue | SocietySolve</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a class="logo" href="index.html">SocietySolve</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="track.html">Track Complaint</a>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="form-card">
+      <span class="eyebrow">COMMUNITY SUPPORT</span>
+      <h1>Report an Issue</h1>
+      <p>Tell us about a problem in your society. We'll help you track it.</p>
+
+      <form id="reportForm">
+
+        <label for="reportTitle">Complaint Title</label>
+        <input
+          type="text"
+          id="reportTitle"
+          placeholder="Example: Street light not working"
+          required
+        >
+
+        <label for="reportCategory">Category</label>
+        <select id="reportCategory" required>
+          <option value="">Select category</option>
+          <option>Road</option>
+          <option>Street Light</option>
+          <option>Water</option>
+          <option>Waste Management</option>
+          <option>Drainage</option>
+          <option>Traffic</option>
+          <option>Infrastructure</option>
+          <option>Environment</option>
+          <option>Other</option>
+        </select>
+
+        <label for="reportLocation">Location</label>
+        <input
+          type="text"
+          id="reportLocation"
+          placeholder="Enter affected location"
+          required
+        >
+
+        <label for="reportDescription">Description</label>
+        <textarea
+          id="reportDescription"
+          rows="5"
+          placeholder="Explain the issue in detail..."
+          required
+        ></textarea>
+
+        <label for="reportImage">Upload Photo (optional)</label>
+        <input
+          type="file"
+          id="reportImage"
+          accept="image/*"
+        >
+
+        <button type="submit" class="btn full-width">
+          Submit Complaint
+        </button>
+      </form>
+
+      <p id="reportMsg" class="form-msg"></p>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+  <script src="js/report.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>

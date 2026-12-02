@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Dashboard | SocietySolve</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a class="logo" href="index.html">SocietySolve</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="report.html">Report Issue</a>
+      <a href="track.html">Track Complaint</a>
+      <button class="logout-link" id="logoutBtn">Logout</button>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="dashboard-head">
+      <div>
+        <span class="eyebrow">RESIDENT PANEL</span>
+        <h1>My Dashboard</h1>
+        <p id="welcomeUser">Welcome to Society Solve!</p>
+      </div>
+
+      <a href="report.html" class="btn">+ New Complaint</a>
+    </section>
+
+    <section class="stats cards">
+      <div>
+        <strong id="userTotal">0</strong>
+        <span>Total Complaints</span>
+      </div>
+      <div>
+        <strong id="userPending">0</strong>
+        <span>Pending</span>
+      </div>
+      <div>
+        <strong id="userProgress">0</strong>
+        <span>In Progress</span>
+      </div>
+      <div>
+        <strong id="userResolved">0</strong>
+        <span>Resolved</span>
+      </div>
+    </section>
+
+    <section class="table-card">
+      <div class="table-heading">
+        <h2>My Complaints</h2>
+        <a href="track.html">Track by ID</a>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Complaint ID</th>
+              <th>Title</th>
+              <th>Category</th>
+              <th>Date</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="userComplaints"></tbody>
+        </table>
+      </div>
+
+      <p id="dashboardMsg" class="form-msg"></p>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>

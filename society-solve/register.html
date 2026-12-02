@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="registerTitle">Register | SocietySolve</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <main class="auth-page">
+    <div class="auth-shell">
+
+      <a class="brand" href="index.html">
+        <span class="brand-mark">SS</span>
+        SocietySolve
+      </a>
+
+      <section class="auth-card">
+        <span class="eyebrow" data-i18n="registerEyebrow">JOIN YOUR COMMUNITY</span>
+        <h1 style="font-size:32px" data-i18n="createAccount">Create account</h1>
+
+        <form id="registerForm">
+
+          <label>
+            <span data-i18n="name">Full Name</span>
+            <input id="regName" type="text" data-i18n-placeholder="namePlaceholder" placeholder="Enter your full name" required>
+          </label>
+
+          <label>
+            <span data-i18n="phone">Phone</span>
+            <input id="regPhone" type="tel" data-i18n-placeholder="phonePlaceholder" placeholder="Enter your phone number" required>
+          </label>
+
+          <label>
+            <span data-i18n="email">Email</span>
+            <input id="regEmail" type="email" data-i18n-placeholder="emailPlaceholder" placeholder="Enter your email" required>
+          </label>
+
+          <label>
+            <span data-i18n="location">Location</span>
+            <input id="regLocation" type="text" data-i18n-placeholder="locationPlaceholder" placeholder="Enter your location" required>
+          </label>
+
+          <label>
+            <span data-i18n="password">Password</span>
+            <input id="regPassword" type="password" minlength="6" data-i18n-placeholder="passwordPlaceholder" placeholder="Create a password" required>
+          </label>
+
+          <label>
+            <span data-i18n="confirmPassword">Confirm password</span>
+            <input id="regConfirm" type="password" data-i18n-placeholder="confirmPasswordPlaceholder" placeholder="Confirm your password" required>
+          </label>
+
+          <p id="registerMsg" class="form-msg"></p>
+
+          <button class="btn primary full" type="submit" data-i18n="createAccount">
+            Create account
+          </button>
+
+        </form>
+
+        <p class="auth-switch">
+          <span data-i18n="alreadyRegistered">Already registered?</span>
+          <a href="login.html" data-i18n="login">Login</a>
+        </p>
+
+      </section>
+    </div>
+  </main>
+
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/chatbot.js"></script>
+
+</body>
+</html>
